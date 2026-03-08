@@ -1,0 +1,10 @@
+venv/
+.pylintrc
+__pycache__/
+db.sqlite3
+media/
+migrations/
+.vscode
+.venv/
+.env
+.idea

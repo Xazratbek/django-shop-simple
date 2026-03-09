@@ -39,6 +39,6 @@ class Product(BaseModel):
         verbose_name = "Mahsulot"
         verbose_name_plural = "Mahsulotlar"
 
-class ProducImages(BaseModel):
+class ProductImages(BaseModel):
     product = models.ForeignKey(Product,on_delete=models.CASCADE,related_name="images")
-    image = models.ImageField(verbose_name="Mahsulot rasmi",upload_to="media/products/%Y/%m/%d",blank=True)
+    image = models.ImageField(verbose_name="Mahsulot rasmi",upload_to="products/%Y/%m/%d",blank=True)

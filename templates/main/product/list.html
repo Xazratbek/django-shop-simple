@@ -1,0 +1,14 @@
+{% extends "main/base.html" %}
+{% block title %}Mahsulotlar ro'yxati{% endblock title %}
+{% block content %}
+    <a href="{% url "shop:product_list" %}">Logotip</a>
+    Mahsulotlar ro'yxati:
+    {% for mahsulot in products %}
+    {{ mahsulot.name }}
+    {{ mahsulot.price }}
+    {{ mahsulot.description }}
+        {% for img in mahsulot.images.all %}
+            <img src="{{ img.image.url }}" alt="{{ mahsulot.name }}">
+        {% endfor %}
+    {% endfor %}
+{% endblock content %}

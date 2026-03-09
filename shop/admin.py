@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Category, Product, ProducImages
+from .models import Category, Product, ProductImages
 
 @admin.register(Category)
 class CategoryAdmin(admin.ModelAdmin):
@@ -7,7 +7,7 @@ class CategoryAdmin(admin.ModelAdmin):
     list_filter = ['name']
 
 class ProductImagesInline(admin.TabularInline):
-    model = ProducImages
+    model = ProductImages
 
 @admin.register(Product)
 class ProductAdmin(admin.ModelAdmin):
